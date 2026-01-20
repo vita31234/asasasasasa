@@ -1,0 +1,1320 @@
+-- ts file was generated at discord.gg/25ms
+
+local genv = getgenv()
+local fenv = getfenv()
+local _5 = loadstring(game:HttpGet([[https://raw.githubusercontent.com/Sub2BK/Stratum/refs/heads/Scripts/LunaUI_Loader_Source.lua]], true))()
+local _call7 = _5:CreateWindow({
+    LoadingTitle = 'Eclipse HUB',
+    Subtitle = 'Best 2026 Script',
+    LogoID = '10729012772',
+    LoadingEnabled = true,
+    Name = 'Eclipse HUB - TPS Street Soccer!',
+    KeySettings = {
+        Subtitle = 'Key System',
+        Title = 'Luna Example Key',
+        SecondAction = {
+            Enabled = true,
+            Type = 'Link',
+            Parameter = '',
+        },
+        SaveInRoot = false,
+        Key = {
+            [1] = 'Example Key',
+        },
+        SaveKey = true,
+        Note = [[Best Key System Ever! Also, Please Use A HWID Keysystem like Pelican, Luarmor etc. that provide key strings based on your HWID since putting a simple string is very easy to bypass]],
+    },
+    LoadingSubtitle = 'by Wisteria',
+    ConfigSettings = {
+        ConfigFolder = 'Eclipse',
+    },
+    KeySystem = false,
+})
+
+_call7:CreateHomeTab({
+    SupportedExecutors = {
+        [1] = 'Volcano',
+        [2] = 'Swift',
+        [3] = 'Wave',
+        [4] = 'Zenith',
+        [5] = 'awp',
+        [6] = 'Potassium',
+        [7] = 'Codex',
+        [8] = 'Delta',
+        [9] = 'Ronix',
+        [10] = 'Hydrogen',
+        [11] = 'Macsploit',
+        [12] = 'Bunni',
+        [13] = 'Velocity',
+    },
+    DiscordInvite = 'ehsG7KhMBn',
+    Icon = 1,
+})
+_5:Notification({
+    Content = [[This is a whole work for y'all, I hope y'all love it and accept it. Made By Love <3 (Wisteria)]],
+    ImageSource = 'Material',
+    Title = 'Eclipse HUB Notification',
+    Icon = 'notifications_active',
+})
+
+local _call13 = _call7:CreateTab({
+    ShowTitle = true,
+    ImageSource = 'Material',
+    Name = 'Reach Tab',
+    Icon = 'dashboard',
+})
+local _call15 = _call7:CreateTab({
+    ShowTitle = true,
+    ImageSource = 'Material',
+    Name = 'React Tab',
+    Icon = 'group',
+})
+local _call17 = _call7:CreateTab({
+    ShowTitle = true,
+    ImageSource = 'Material',
+    Name = 'Misc Tab',
+    Icon = 'shopping_cart',
+})
+local _call19 = _call7:CreateTab({
+    ShowTitle = true,
+    ImageSource = 'Material',
+    Name = 'Fun Tab',
+    Icon = 'source',
+})
+local _call21 = _call7:CreateTab({
+    ShowTitle = true,
+    ImageSource = 'Material',
+    Name = 'Settings Tab',
+    Icon = 'settings',
+})
+local _call23 = game:GetService('Players')
+local _call25 = game:GetService('RunService')
+
+_call13:CreateSection('Reach (LEG)')
+
+local _call31 = Instance.new('Part')
+
+_call31.Name = 'LegReachIndicator'
+_call31.Anchored = true
+_call31.CanCollide = false
+_call31.Material = Enum.Material.Neon
+_call31.Color = Color3.fromRGB(0, 255, 255)
+_call31.Transparency = 1
+_call31.Parent = workspace
+
+_call13:CreateToggle({
+    Callback = function(_38)
+        _call25.RenderStepped:Connect(function(_42, _42_2, _42_3, _42_4)
+            local _LocalPlayer43 = _call23.LocalPlayer
+            local _Character44 = _LocalPlayer43.Character
+            local _workspaceTPSSystem47 = workspace.TPSSystem
+            local _Idx51 = game:GetService('Lighting')[_LocalPlayer43.Name]
+            local _ = _Character44:FindFirstChildOfClass('Humanoid').RigType == Enum.HumanoidRigType.R6
+            local _ = _Idx51:FindFirstChild('PreferredFoot').Value
+            local _call60 = _Character44:FindFirstChild('LeftLowerLeg')
+
+            _call31.CFrame = CFrame.new(_call60.Position)
+            _call31.Transparency = 1
+            _call31.Size = Vector3.new(0, 0, 0)
+
+            math.abs((_call60.Position - _workspaceTPSSystem47:FindFirstChild('TPS').Position).X)
+            error('line 2: attempt to compare table <= number')
+        end)
+    end,
+    Name = 'Enable Leg Reach',
+    Default = false,
+})
+_call13:CreateToggle({
+    Callback = function(_73, _73_2, _73_3) end,
+    Name = 'Show Leg Indicator',
+    Default = false,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 1',
+    Callback = function()
+        _call31.Size = Vector3.new(2, 2, 2)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 2',
+    Callback = function()
+        _call31.Size = Vector3.new(4, 4, 4)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 3',
+    Callback = function()
+        _call31.Size = Vector3.new(6, 6, 6)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 4',
+    Callback = function()
+        _call31.Size = Vector3.new(8, 8, 8)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 5',
+    Callback = function()
+        _call31.Size = Vector3.new(10, 10, 10)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 6',
+    Callback = function()
+        _call31.Size = Vector3.new(12, 12, 12)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 7',
+    Callback = function()
+        _call31.Size = Vector3.new(14, 14, 14)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 8',
+    Callback = function()
+        _call31.Size = Vector3.new(16, 16, 16)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 9',
+    Callback = function()
+        _call31.Size = Vector3.new(18, 18, 18)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 10',
+    Callback = function()
+        _call31.Size = Vector3.new(20, 20, 20)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 11',
+    Callback = function()
+        _call31.Size = Vector3.new(22, 22, 22)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 12',
+    Callback = function()
+        _call31.Size = Vector3.new(24, 24, 24)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 13',
+    Callback = function()
+        _call31.Size = Vector3.new(26, 26, 26)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 14',
+    Callback = function()
+        _call31.Size = Vector3.new(28, 28, 28)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Leg Reach 15',
+    Callback = function()
+        _call31.Size = Vector3.new(30, 30, 30)
+    end,
+})
+_call13:CreateSection('Reach (BALL)')
+
+local _call152 = Instance.new('Part')
+
+_call152.Name = 'BallReachIndicator'
+_call152.Anchored = true
+_call152.CanCollide = false
+_call152.Material = Enum.Material.Neon
+_call152.Color = Color3.fromRGB(255, 0, 0)
+_call152.Transparency = 1
+_call152.Parent = workspace
+
+_call13:CreateToggle({
+    Callback = function(_159, _159_2)
+        _call25.RenderStepped:Connect(function(_163, _163_2, _163_3)
+            local _Character165 = _call23.LocalPlayer.Character
+            local _call170 = workspace.TPSSystem:FindFirstChild('TPS')
+
+            _call152.CFrame = CFrame.new(_call170.Position)
+            _call152.Transparency = 1
+            _call152.Size = Vector3.new(0, 0, 0)
+
+            math.abs((_Character165:FindFirstChild('HumanoidRootPart').Position - _call170.Position).X)
+            error('line 2: attempt to compare table <= number')
+        end)
+    end,
+    Name = 'Enable Ball Reach',
+    Default = false,
+})
+_call13:CreateToggle({
+    Callback = function(_183) end,
+    Name = 'Show Ball Indicator',
+    Default = false,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 1',
+    Callback = function()
+        _call152.Size = Vector3.new(2, 2, 2)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 2',
+    Callback = function()
+        _call152.Size = Vector3.new(4, 4, 4)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 3',
+    Callback = function()
+        _call152.Size = Vector3.new(6, 6, 6)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 4',
+    Callback = function()
+        _call152.Size = Vector3.new(8, 8, 8)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 5',
+    Callback = function()
+        _call152.Size = Vector3.new(10, 10, 10)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 6',
+    Callback = function()
+        _call152.Size = Vector3.new(12, 12, 12)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 7',
+    Callback = function()
+        _call152.Size = Vector3.new(14, 14, 14)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 8',
+    Callback = function()
+        _call152.Size = Vector3.new(16, 16, 16)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 9',
+    Callback = function()
+        _call152.Size = Vector3.new(18, 18, 18)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 10',
+    Callback = function()
+        _call152.Size = Vector3.new(20, 20, 20)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 11',
+    Callback = function()
+        _call152.Size = Vector3.new(22, 22, 22)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 12',
+    Callback = function()
+        _call152.Size = Vector3.new(24, 24, 24)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 13',
+    Callback = function()
+        _call152.Size = Vector3.new(26, 26, 26)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 14',
+    Callback = function()
+        _call152.Size = Vector3.new(28, 28, 28)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Ball Reach 15',
+    Callback = function()
+        _call152.Size = Vector3.new(30, 30, 30)
+    end,
+})
+_call13:CreateSection('Reach (HEAD)')
+
+local _call262 = Instance.new('Part')
+
+_call262.Name = 'HeadReachIndicator'
+_call262.Anchored = true
+_call262.CanCollide = false
+_call262.Material = Enum.Material.Neon
+_call262.Color = Color3.fromRGB(128, 0, 128)
+_call262.Transparency = 1
+_call262.Parent = workspace
+
+_call13:CreateToggle({
+    Callback = function(_269, _269_2, _269_3, _269_4, _269_5)
+        _call25.RenderStepped:Connect(function(_273, _273_2, _273_3)
+            local _call277 = _call23.LocalPlayer.Character:FindFirstChild('Head')
+            local _workspaceTPSSystem278 = workspace.TPSSystem
+
+            _call262.CFrame = CFrame.new(_call277.Position)
+            _call262.Transparency = 1
+            _call262.Size = Vector3.new(0, 0, 0)
+
+            math.abs((_call277.Position - _workspaceTPSSystem278:FindFirstChild('TPS').Position).X)
+            error('line 2: attempt to compare table <= number')
+        end)
+    end,
+    Name = 'Enable Head Reach',
+    Default = false,
+})
+_call13:CreateToggle({
+    Callback = function(_293, _293_2, _293_3, _293_4) end,
+    Name = 'Show Head Indicator',
+    Default = false,
+})
+_call13:CreateButton({
+    Name = 'Set Head Reach 1',
+    Callback = function()
+        _call262.Size = Vector3.new(2, 2, 2)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Head Reach 2',
+    Callback = function()
+        _call262.Size = Vector3.new(4, 4, 4)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Head Reach 3',
+    Callback = function()
+        _call262.Size = Vector3.new(6, 6, 6)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Head Reach 4',
+    Callback = function()
+        _call262.Size = Vector3.new(8, 8, 8)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Set Head Reach 5',
+    Callback = function()
+        _call262.Size = Vector3.new(10, 10, 10)
+    end,
+})
+_call13:CreateButton({
+    Name = 'Disable ALL Reach',
+    Callback = function(_321)
+        fenv.REACH_X = 0
+        fenv.REACH_Y = 0
+        fenv.REACH_Z = 0
+        _call31.Size = Vector3.new(30, 30, 30)
+        _call152.Size = Vector3.new(0, 0, 0)
+        _call262.Size = Vector3.new(0, 0, 0)
+    end,
+})
+_call21:BuildConfigSection()
+_call21:CreateDivider()
+_call21:BuildThemeSection()
+_call21:CreateDivider()
+_call21:CreateBind({
+    HoldToInteract = false,
+    Name = 'Eclipse HUB UI/Interface Keybind',
+    OnChangedCallback = function(_338, _338_2, _338_3)
+        _call7.Bind = _338
+    end,
+    Callback = function(_339, _339_2, _339_3, _339_4, _339_5) end,
+    CurrentBind = 'K',
+    Description = 'Set a Keybind To Open When Closed The UI/Interface',
+}, 'WindowMenuBind')
+_5:LoadAutoloadConfig()
+_call15:CreateButton({
+    Callback = function(_344)
+        local _ = game:GetService('Players').LocalPlayer
+        local _callgetrawmetatable348 = getrawmetatable(game)
+        local _namecall349 = _callgetrawmetatable348.namecall
+
+        setreadonly(_callgetrawmetatable348, false)
+        newcclosure(function(...)
+            local _351_vararg1, _351_vararg2, _351_vararg3, _351_vararg4, _351_vararg5, _351_vararg6, _351_vararg7, _351_vararg8, _351_vararg9, _351_vararg10 = ...
+
+            fenv.args = {
+                [1] = _351_vararg2,
+                [2] = _351_vararg3,
+                [3] = _351_vararg4,
+                [4] = _351_vararg5,
+                [5] = _351_vararg6,
+                [6] = _351_vararg7,
+                [7] = _351_vararg8,
+                [8] = _351_vararg9,
+                [9] = _351_vararg10,
+            }
+            fenv.method = tostring(getnamecallmethod())
+
+            local _call354 = _namecall349(...)
+
+            return _call354
+        end)
+
+        _callgetrawmetatable348.namecall = function(...)
+            local _355_vararg1, _355_vararg2, _355_vararg3, _355_vararg4, _355_vararg5, _355_vararg6, _355_vararg7, _355_vararg8, _355_vararg9, _355_vararg10 = ...
+
+            fenv.args = {
+                [1] = _355_vararg2,
+                [2] = _355_vararg3,
+                [3] = _355_vararg4,
+                [4] = _355_vararg5,
+                [5] = _355_vararg6,
+                [6] = _355_vararg7,
+                [7] = _355_vararg8,
+                [8] = _355_vararg9,
+                [9] = _355_vararg10,
+            }
+            fenv.method = tostring(getnamecallmethod())
+
+            local _call358 = _namecall349(...)
+
+            return _call358
+        end
+
+        setreadonly(_callgetrawmetatable348, true)
+    end,
+    Name = 'Dribble React',
+    Default = false,
+})
+_call15:CreateButton({
+    Callback = function(_362, _362_2, _362_3, _362_4, _362_5)
+        _G.Vector = Vector3.new(1 / 0, 1 / 0, 1 / 0)
+
+        local _callgetrawmetatable365 = getrawmetatable(game)
+        local _namecall366 = _callgetrawmetatable365.namecall
+
+        setreadonly(_callgetrawmetatable365, false)
+        newcclosure(function(...)
+            local _368_vararg1, _368_vararg2, _368_vararg3, _368_vararg4, _368_vararg5, _368_vararg6, _368_vararg7, _368_vararg8, _368_vararg9, _368_vararg10 = ...
+
+            fenv.args = {
+                [1] = _368_vararg2,
+                [2] = _368_vararg3,
+                [3] = _368_vararg4,
+                [4] = _368_vararg5,
+                [5] = _368_vararg6,
+                [6] = _368_vararg7,
+                [7] = _368_vararg8,
+                [8] = _368_vararg9,
+                [9] = _368_vararg10,
+            }
+            fenv.method = tostring(getnamecallmethod())
+
+            local _call371 = _namecall366(...)
+
+            return _call371
+        end)
+
+        _callgetrawmetatable365.namecall = function(...)
+            local _372_vararg1, _372_vararg2, _372_vararg3, _372_vararg4, _372_vararg5, _372_vararg6, _372_vararg7, _372_vararg8, _372_vararg9, _372_vararg10 = ...
+
+            fenv.args = {
+                [1] = _372_vararg2,
+                [2] = _372_vararg3,
+                [3] = _372_vararg4,
+                [4] = _372_vararg5,
+                [5] = _372_vararg6,
+                [6] = _372_vararg7,
+                [7] = _372_vararg8,
+                [8] = _372_vararg9,
+                [9] = _372_vararg10,
+            }
+            fenv.method = tostring(getnamecallmethod())
+
+            local _call375 = _namecall366(...)
+
+            return _call375
+        end
+
+        setreadonly(_callgetrawmetatable365, true)
+    end,
+    Name = 'Kick React',
+    Default = false,
+})
+_call15:CreateButton({
+    Callback = function(_379, _379_2, _379_3)
+        Vector3.new(1 / 0, 1 / 0, 1 / 0)
+
+        local _callgetrawmetatable382 = getrawmetatable(game)
+        local _namecall383 = _callgetrawmetatable382.namecall
+
+        setreadonly(_callgetrawmetatable382, false)
+        newcclosure(function(...)
+            local _385_vararg1, _385_vararg2, _385_vararg3, _385_vararg4, _385_vararg5, _385_vararg6, _385_vararg7, _385_vararg8, _385_vararg9, _385_vararg10 = ...
+
+            fenv.args = {
+                [1] = _385_vararg2,
+                [2] = _385_vararg3,
+                [3] = _385_vararg4,
+                [4] = _385_vararg5,
+                [5] = _385_vararg6,
+                [6] = _385_vararg7,
+                [7] = _385_vararg8,
+                [8] = _385_vararg9,
+                [9] = _385_vararg10,
+            }
+            fenv.method = tostring(getnamecallmethod())
+
+            local _call388 = _namecall383(...)
+
+            return _call388
+        end)
+
+        _callgetrawmetatable382.namecall = function(...)
+            local _389_vararg1, _389_vararg2, _389_vararg3, _389_vararg4, _389_vararg5, _389_vararg6, _389_vararg7, _389_vararg8, _389_vararg9, _389_vararg10 = ...
+
+            fenv.args = {
+                [1] = _389_vararg2,
+                [2] = _389_vararg3,
+                [3] = _389_vararg4,
+                [4] = _389_vararg5,
+                [5] = _389_vararg6,
+                [6] = _389_vararg7,
+                [7] = _389_vararg8,
+                [8] = _389_vararg9,
+                [9] = _389_vararg10,
+            }
+            fenv.method = tostring(getnamecallmethod())
+
+            local _call392 = _namecall383(...)
+
+            return _call392
+        end
+
+        setreadonly(_callgetrawmetatable382, true)
+    end,
+    Name = 'Shooting React',
+    Default = false,
+})
+_call15:CreateButton({
+    Callback = function(_396, _396_2, _396_3)
+        genv.Kitten = 10
+
+        local _ = genv.ED_AntiKick
+
+        game:GetService('Players')
+        game:GetService('StarterGui')
+
+        genv.ED_AntiKick = {
+            Enabled = true,
+            SendNotifications = true,
+            CheckCaller = false,
+        }
+
+        newcclosure(function(...)
+            local _ = genv.ED_AntiKick
+
+            string.lower(getnamecallmethod())
+            error('line 2: attempt to call a nil value')
+        end)
+        hookmetamethod(game, '__namecall', function(...)
+            local _ = genv.ED_AntiKick
+
+            string.lower(getnamecallmethod())
+            error('line 2: attempt to call a nil value')
+        end)
+        loadstring(game:HttpGet([[https://raw.githubusercontent.com/athenascript/athenamobilepaid/main/lua]]))()
+    end,
+    Name = 'Alz React',
+    Default = false,
+})
+_call15:CreateButton({
+    Callback = function(_417, _417_2, _417_3, _417_4)
+        genv.Kitten = 5
+
+        loadstring(game:HttpGet('https://pastebin.com/raw/GrePU9TQ', true))()
+    end,
+    Name = 'W React',
+    Default = false,
+})
+_call15:CreateButton({
+    Callback = function()
+        genv.Kitten = 5
+
+        local _call429 = game:GetService('RunService').RenderStepped:Connect(function(_430, _430_2, _430_3, _430_4, _430_5)
+            local _ = game.Players.LocalPlayer.Character.Humanoid.RigType == Enum.HumanoidRigType.R6
+            local _ = game.Players.LocalPlayer.Character.Humanoid.RigType == Enum.HumanoidRigType.R15
+        end)
+
+        fenv.RunStepped = _call429
+
+        _call429:Disconnect()
+    end,
+    Name = 'Great React',
+    Default = false,
+})
+_call17:CreateToggle({
+    Callback = function(_451, _451_2)
+        local _call458 = game:GetService('Players').LocalPlayer:WaitForChild('PlayerGui'):WaitForChild('Start')
+        local _call464 = _call458:WaitForChild('GamePassMenu'):WaitForChild('Items'):WaitForChild('Cooldown')
+        local _call466 = _call458:WaitForChild('PowerShot')
+        local _call468 = _call464:FindFirstChild('Tick')
+
+        _call468.Visible = true
+
+        local _call470 = _call464:FindFirstChild('Cooldown')
+
+        _call470.Style = 'RobloxRoundButton'
+
+        local _call472 = _call466:FindFirstChild('PowerValue')
+
+        _call472.Value = 30
+    end,
+    Name = 'Faster Cooldown',
+    Default = false,
+})
+_call17:CreateToggle({
+    Callback = function(_475)
+        local _LocalPlayer478 = game:GetService('Players').LocalPlayer
+        local _call482 = _LocalPlayer478:WaitForChild('PlayerGui'):WaitForChild('Start')
+        local _call488 = _call482:WaitForChild('GamePassMenu'):WaitForChild('Items'):WaitForChild('BlueFlame')
+        local _call490 = _call482:WaitForChild('PowerShot')
+        local _call492 = _LocalPlayer478:WaitForChild('Backpack')
+        local _call494 = _call488:FindFirstChild('Tick')
+
+        _call494.Visible = true
+
+        local _call496 = _call488:FindFirstChild('BlueFlame')
+
+        _call496.Style = 'RobloxRoundButton'
+        _call490.Image = 'rbxassetid://5366457711'
+
+        local _call498 = _call492:FindFirstChild('FValue')
+
+        _call498.Value = 2
+    end,
+    Name = 'Blue Flame',
+    Default = false,
+})
+_call17:CreateButton({
+    Name = 'Unlock Celebrations',
+    Callback = function(_501)
+        _call17:CreateDialog({
+            Content = 'Are you sure you want to unlock all Celebrations?',
+            Title = 'Unlock Celebrations',
+            Buttons = {
+                [1] = {
+                    Name = 'Confirm',
+                    Callback = function(_504, _504_2)
+                        local _LocalPlayer507 = game:GetService('Players').LocalPlayer
+                        local _call511 = _LocalPlayer507:WaitForChild('PlayerGui'):WaitForChild('Start')
+                        local _call515 = _call511:WaitForChild('GamePassMenu'):WaitForChild('Items')
+                        local _call519 = _call511:WaitForChild('Celebrations'):WaitForChild('CelebrationsSelect')
+                        local _call523 = _LocalPlayer507:WaitForChild('Backpack'):WaitForChild('CelebrationsModule')
+                        local _call525 = _call515:FindFirstChild('CelebrationPack1')
+                        local _Tick526 = _call525.Tick
+
+                        _Tick526.Visible = true
+
+                        local _Idx528 = _call525[_call525.Name]
+
+                        _Idx528.Style = 'RobloxRoundButton'
+
+                        local _Button531 = _call519:FindFirstChild('Package1').Button
+
+                        _Button531.Visible = false
+
+                        local _call533 = _call515:FindFirstChild('CelebrationPack2')
+                        local _Tick534 = _call533.Tick
+
+                        _Tick534.Visible = true
+
+                        local _Idx536 = _call533[_call533.Name]
+
+                        _Idx536.Style = 'RobloxRoundButton'
+
+                        local _Button539 = _call519:FindFirstChild('Package2').Button
+
+                        _Button539.Visible = false
+
+                        local _call541 = _call515:FindFirstChild('CelebrationPack3')
+                        local _Tick542 = _call541.Tick
+
+                        _Tick542.Visible = true
+
+                        local _Idx544 = _call541[_call541.Name]
+
+                        _Idx544.Style = 'RobloxRoundButton'
+
+                        local _Button547 = _call519:FindFirstChild('Package3').Button
+
+                        _Button547.Visible = false
+
+                        local _call549 = _call515:FindFirstChild('CelebrationPack4')
+                        local _Tick550 = _call549.Tick
+
+                        _Tick550.Visible = true
+
+                        local _Idx552 = _call549[_call549.Name]
+
+                        _Idx552.Style = 'RobloxRoundButton'
+
+                        local _Button555 = _call519:FindFirstChild('Package4').Button
+
+                        _Button555.Visible = false
+
+                        local _call557 = _call515:FindFirstChild('CelebrationPack5')
+                        local _Tick558 = _call557.Tick
+
+                        _Tick558.Visible = true
+
+                        local _Idx560 = _call557[_call557.Name]
+
+                        _Idx560.Style = 'RobloxRoundButton'
+
+                        local _Button563 = _call519:FindFirstChild('Package5').Button
+
+                        _Button563.Visible = false
+
+                        local _call565 = _call519:FindFirstChild('SF04')
+
+                        _call565.Active = true
+                        _call565.Selectable = true
+
+                        local _Script566 = _call565.Script
+
+                        _Script566.Disabled = false
+
+                        _call565.MouseButton1Click:Connect(function(_570)
+                            require(_call523).Celebration4()
+                        end)
+
+                        local _call575 = _call519:FindFirstChild('SF05')
+
+                        _call575.Active = true
+                        _call575.Selectable = true
+
+                        local _Script576 = _call575.Script
+
+                        _Script576.Disabled = false
+
+                        _call575.MouseButton1Click:Connect(function(_580)
+                            require(_call523).Celebration5()
+                        end)
+
+                        local _call585 = _call519:FindFirstChild('SF06')
+
+                        _call585.Active = true
+                        _call585.Selectable = true
+
+                        local _Script586 = _call585.Script
+
+                        _Script586.Disabled = false
+
+                        _call585.MouseButton1Click:Connect(function(_590)
+                            require(_call523).Celebration6()
+                        end)
+
+                        local _call595 = _call519:FindFirstChild('SF07')
+
+                        _call595.Active = true
+                        _call595.Selectable = true
+
+                        local _Script596 = _call595.Script
+
+                        _Script596.Disabled = false
+
+                        _call595.MouseButton1Click:Connect(function(_600)
+                            require(_call523).Celebration7()
+                        end)
+
+                        local _call605 = _call519:FindFirstChild('SF08')
+
+                        _call605.Active = true
+                        _call605.Selectable = true
+
+                        local _Script606 = _call605.Script
+
+                        _Script606.Disabled = false
+
+                        _call605.MouseButton1Click:Connect(function(_610)
+                            require(_call523).Celebration8()
+                        end)
+
+                        local _call615 = _call519:FindFirstChild('SF09')
+
+                        _call615.Active = true
+                        _call615.Selectable = true
+
+                        local _Script616 = _call615.Script
+
+                        _Script616.Disabled = false
+
+                        _call615.MouseButton1Click:Connect(function(_620)
+                            require(_call523).Celebration9()
+                        end)
+
+                        local _call625 = _call519:FindFirstChild('SF10')
+
+                        _call625.Active = true
+                        _call625.Selectable = true
+
+                        local _Script626 = _call625.Script
+
+                        _Script626.Disabled = false
+
+                        _call625.MouseButton1Click:Connect(function(_630)
+                            require(_call523).Celebration10()
+                        end)
+
+                        local _call635 = _call519:FindFirstChild('SF11')
+
+                        _call635.Active = true
+                        _call635.Selectable = true
+
+                        local _Script636 = _call635.Script
+
+                        _Script636.Disabled = false
+
+                        _call635.MouseButton1Click:Connect(function(_640)
+                            require(_call523).Celebration11()
+                        end)
+
+                        local _call645 = _call519:FindFirstChild('SF12')
+
+                        _call645.Active = true
+                        _call645.Selectable = true
+
+                        local _Script646 = _call645.Script
+
+                        _Script646.Disabled = false
+
+                        _call645.MouseButton1Click:Connect(function(_650)
+                            require(_call523).Celebration12()
+                        end)
+
+                        local _call655 = _call519:FindFirstChild('SF13')
+
+                        _call655.Active = true
+                        _call655.Selectable = true
+
+                        local _Script656 = _call655.Script
+
+                        _Script656.Disabled = false
+
+                        _call655.MouseButton1Click:Connect(function(_660)
+                            require(_call523).Celebration13()
+                        end)
+
+                        local _call665 = _call519:FindFirstChild('SF14')
+
+                        _call665.Active = true
+                        _call665.Selectable = true
+
+                        local _Script666 = _call665.Script
+
+                        _Script666.Disabled = false
+
+                        _call665.MouseButton1Click:Connect(function(_670)
+                            require(_call523).Celebration14()
+                        end)
+
+                        local _call675 = _call519:FindFirstChild('SF15')
+
+                        _call675.Active = true
+                        _call675.Selectable = true
+
+                        local _Script676 = _call675.Script
+
+                        _Script676.Disabled = false
+
+                        _call675.MouseButton1Click:Connect(function(_680)
+                            require(_call523).Celebration15()
+                        end)
+
+                        local _call685 = _call519:FindFirstChild('SF16')
+
+                        _call685.Active = true
+                        _call685.Selectable = true
+
+                        local _Script686 = _call685.Script
+
+                        _Script686.Disabled = false
+
+                        _call685.MouseButton1Click:Connect(function(_690)
+                            require(_call523).Celebration16()
+                        end)
+
+                        local _call695 = _call519:FindFirstChild('SF17')
+
+                        _call695.Active = true
+                        _call695.Selectable = true
+
+                        local _Script696 = _call695.Script
+
+                        _Script696.Disabled = false
+
+                        _call695.MouseButton1Click:Connect(function(_700)
+                            require(_call523).Celebration17()
+                        end)
+
+                        local _call705 = _call519:FindFirstChild('SF18')
+
+                        _call705.Active = true
+                        _call705.Selectable = true
+
+                        local _Script706 = _call705.Script
+
+                        _Script706.Disabled = false
+
+                        _call705.MouseButton1Click:Connect(function(_710)
+                            require(_call523).Celebration18()
+                        end)
+                    end,
+                },
+                [2] = {
+                    Name = 'Cancel',
+                    Callback = function(_714) end,
+                },
+            },
+        })
+    end,
+})
+_call19:CreateButton({
+    Name = 'FPS Unlocker',
+    Callback = function(_717, _717_2, _717_3)
+        local _call719 = game:GetService('UserInputService')
+        local _call721 = game:GetService('RunService')
+
+        _call719.WindowFocusReleased:Connect(function(_725, _725_2, _725_3)
+            _call721.Set3dRenderingEnabled(_call721, false)
+            setfpscap(10)
+
+            for _731, _731_2 in pairs(workspace:GetDescendants())do
+                local _ = _731_2.ClassName
+                local _ = _731_2.ClassName
+                local _ = _731_2.ClassName
+                local _ = _731_2.ClassName
+                local _ = _731_2.ClassName
+            end
+            for _739, _739_2 in next, game:GetDescendants()do
+                _739_2:IsA('Part')
+
+                _739_2.Material = Enum.Material.SmoothPlastic
+
+                _739_2:IsA('ParticleEmitter')
+
+                _739_2.Enabled = false
+
+                _739_2:IsA('BloomEffect')
+
+                _739_2.Enabled = false
+
+                _739_2:IsA('Decal')
+
+                _739_2.Texture = ''
+
+                _739_2:IsA('Sky')
+
+                _739_2.Parent = nil
+            end
+
+            game:GetService('TestService'):Message([[Effects Disabler Script : Successfully disabled 5 assets / effects. Settings :]])
+            print('Textures: true')
+            print('VisualEffects: true')
+            print('Sky: true')
+            print('Particles: true')
+            print('Parts: true')
+        end)
+        _call719.WindowFocused:Connect(function(_764, _764_2, _764_3)
+            _call721.Set3dRenderingEnabled(_call721, true)
+            setfpscap(360)
+        end)
+    end,
+})
+_call19:CreateButton({
+    Name = 'FPS Booster',
+    Callback = function(_770, _770_2)
+        genv.Kitten = 5
+
+        local _gameLighting772 = game.Lighting
+        local _Terrain773 = game.Workspace.Terrain
+
+        _Terrain773.WaterWaveSize = 0
+        _Terrain773.WaterWaveSpeed = 0
+        _Terrain773.WaterReflectance = 0
+        _Terrain773.WaterTransparency = 0
+        _gameLighting772.GlobalShadows = false
+        _gameLighting772.FogEnd = 9000000000
+        _gameLighting772.Brightness = 0
+
+        local _ = fenv.settings
+
+        error('line 2: attempt to call a nil value')
+    end,
+})
+_call17:CreateInput({
+    Placeholder = '0.01 - 0.10',
+    Name = 'Clumsy \u{26a0}\u{fe0f} Only use numbers from 0.01 - 0.10',
+    Numeric = true,
+    Finished = true,
+    Callback = function(_777, _777_2, _777_3, _777_4, _777_5) end,
+    Default = '0',
+})
+_call19:CreateButton({
+    Name = 'Normal RTX',
+    Callback = function(_780, _780_2)
+        genv.Kitten = 10
+
+        local _gameLighting781 = game.Lighting
+
+        for _784, _784_2 in pairs(_gameLighting781:GetChildren())do
+            _784_2:Destroy()
+        end
+
+        local _workspaceTerrain787 = workspace.Terrain
+        local _call789 = Instance.new('ColorCorrectionEffect')
+        local _call791 = Instance.new('BloomEffect')
+        local _call793 = Instance.new('SunRaysEffect')
+        local _call795 = Instance.new('BlurEffect')
+
+        _call789.Parent = _gameLighting781
+        _call791.Parent = _gameLighting781
+        _call793.Parent = _gameLighting781
+        _call795.Parent = _gameLighting781
+        _call789.Enabled = false
+        _call789.Contrast = 0.15
+        _call789.Brightness = 0.1
+        _call789.Saturation = 0.25
+        _call789.TintColor = Color3.fromRGB(255, 222, 211)
+        _call791.Enabled = false
+        _call791.Intensity = 0.1
+        _call793.Enabled = false
+        _call793.Intensity = 0.2
+        _call793.Spread = 1
+        _call791.Enabled = false
+        _call791.Intensity = 0.05
+        _call791.Size = 32
+        _call791.Threshold = 1
+        _call795.Enabled = false
+        _call795.Size = 6
+        _call789.Enabled = true
+        _call793.Enabled = true
+        _workspaceTerrain787.WaterColor = Color3.fromRGB(10, 10, 24)
+        _workspaceTerrain787.WaterWaveSize = 0.1
+        _workspaceTerrain787.WaterWaveSpeed = 22
+        _workspaceTerrain787.WaterTransparency = 0.9
+        _workspaceTerrain787.WaterReflectance = 0.05
+        _gameLighting781.Ambient = Color3.fromRGB(0, 0, 0)
+        _gameLighting781.Brightness = 4
+        _gameLighting781.ColorShift_Bottom = Color3.fromRGB(0, 0, 0)
+        _gameLighting781.ColorShift_Top = Color3.fromRGB(0, 0, 0)
+        _gameLighting781.ExposureCompensation = 0
+        _gameLighting781.FogColor = Color3.fromRGB(132, 132, 132)
+        _gameLighting781.GlobalShadows = true
+        _gameLighting781.OutdoorAmbient = Color3.fromRGB(112, 117, 128)
+        _gameLighting781.Outlines = false
+    end,
+})
+_call17:CreateInput({
+    Placeholder = 'Enter level',
+    Name = 'Level Changer',
+    Numeric = true,
+    Finished = true,
+    Callback = function(_812, _812_2, _812_3, _812_4) end,
+    Default = '0',
+})
+_call19:CreateInput({
+    Placeholder = 'Enter brightness',
+    Name = 'Brightness',
+    Numeric = true,
+    Finished = false,
+    Callback = function(_815) end,
+    Default = '',
+})
+_call19:CreateButton({
+    Name = 'Old Grass',
+    Callback = function(_818, _818_2)
+        spawn(function(_820, _820_2, _820_3, _820_4, _820_5)
+            local _SoccerField822 = workspace.SoccerFieldParts.SoccerField
+
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+            _SoccerField822.Color = Color3.new(0.16078431372549, 0.38823529411765, 0.10588235294118)
+
+            wait(60)
+            _SoccerField822:FindFirstChild('Dirt'):Destroy()
+
+            _SoccerField822.Material = Enum.Material.Granite
+
+            error('internal 551: <25ms: infinitelooperror>')
+        end)
+    end,
+})
+_call17:CreateButton({
+    Callback = function(_984, _984_2, _984_3, _984_4, _984_5)
+        _call17:CreateDialog({
+            Content = 'Are you sure to enable admin?',
+            Name = 'Admin',
+            Buttons = {
+                [1] = {
+                    Name = 'Confirm',
+                    Callback = function(_987, _987_2, _987_3, _987_4)
+                        loadstring(game:HttpGet([[https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source]]))()
+                    end,
+                },
+                [2] = {
+                    Name = 'Cancel',
+                    Callback = function(_992, _992_2, _992_3, _992_4) end,
+                },
+            },
+        })
+    end,
+    Name = 'Admin',
+    Description = "Gives you Admin (Don't use features like Fly)",
+})
+_call19:CreateDropdown({
+    Callback = function(_995)
+        local _TPS998 = game.Workspace.TPSSystem.TPS
+        local _Decal1999 = _TPS998.Decal1
+
+        _Decal1999.Texture = nil
+
+        local _Decal21000 = _TPS998.Decal2
+
+        _Decal21000.Texture = nil
+
+        local _Decal31001 = _TPS998.Decal3
+
+        _Decal31001.Texture = nil
+
+        local _Decal41002 = _TPS998.Decal4
+
+        _Decal41002.Texture = nil
+
+        local _Decal51003 = _TPS998.Decal5
+
+        _Decal51003.Texture = nil
+
+        local _Decal61004 = _TPS998.Decal6
+
+        _Decal61004.Texture = nil
+    end,
+    Default = 'Default',
+    Name = 'Ball Texture',
+    Options = {
+        [1] = 'Default',
+        [2] = 'Adidas Brazuca',
+        [3] = 'Adidas Jabulani',
+    },
+})
